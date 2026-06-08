@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <h2>Jorge Anakin Ramirez</h2>
+    <title>La Reforestacion en Mexico</title>
+</head>
+
+<body>
+
+    <h1>La Reforestacion: Cuidemos Nuestros Bosques</h1>
+
+    <p>
+        Mexico posee una gran riqueza de especies forestales que contribuyen a colocarlo entre los
+        cinco primeros paises del mundo por su biodiversidad. Desafortunadamente nuestro pais enfrenta
+        procesos crecientes de deforestacion, perdida y degradacion de los ecosistemas, lo cual ha
+        destruido grandes superficies forestales. Ante esta situacion, la reforestacion o siembra de
+        arboles surge como un conjunto de actividades clave que comprende la planeacion, operacion,
+        control y supervision de procesos para recuperar la vegetacion.
+    </p>
+
+    <h2>Cual es el problema</h2>
+
+    <p>
+        Existe una perdida y degradacion constante de los ecosistemas forestales y selvas en el pais. 
+        Los disturbios en muchas zonas han sido tan recurrentes y graves que se dificulta por completo
+        la posibilidad de recuperacion de la vegetacion por medios naturales. Esto pone en una situacion
+        de alto riesgo a la flora y fauna locales, ademas de generar graves problemas ecologicos a nivel nacional.
+    </p>
+
+    <h2>Causas</h2>
+
+    <ul>
+        <li>Demanda creciente de terrenos para la agricultura.</li>
+        <li>Expansion de la ganaderia.</li>
+        <li>Creacion de nuevos desarrollos urbanos.</li>
+        <li>Construccion de proyectos turisticos.</li>
+        <li>Sobreexplotacion indiscriminada de bosques y selvas.</li>
+        <li>Falta de interes y compromiso social eficaz en el pasado.</li>
+    </ul>
+
+    <h2>Consecuencias</h2>
+
+    <p>
+        La perdida de zonas forestales provoca la posible modificacion del clima local y la perdida de 
+        servicios ambientales esenciales. Se reducen los beneficios directos como la sombra, madera, leña y
+        alimentos. A nivel del suelo, se elimina la caida de hojarasca y la descomposicion organica, causando
+        la perdida de fertilidad, erosion, compactacion de la tierra y una menor capacidad para retener humedad.
+    </p>
+
+    <h2>Posibles soluciones</h2>
+
+    <ul>
+        <li>Implementar programas de reforestacion urbana para estetica, investigacion y control de sombras.</li>
+        <li>Realizar reforestacion rural de conservacion, proteccion y restauracion en zonas degradadas.</li>
+        <li>Promover practicas agroforestales y productivas sustentables.</li>
+        <li>Intervenir activamente para facilitar la estabilizacion de las condiciones del ambiente.</li>
+        <li>Fomentar el compromiso social para lograr un rendimiento indefinido de los recursos forestales.</li>
+    </ul>
+
+    <h2>Imagen relacionada</h2>
+
+    <img src="https://allaboutlimassol.com/assets/components/phpthumbof/cache/2211024-0.trees.5dd0737863529fa36646fb698c801d13.jpg"
+         alt="Personas plantando arboles para recuperar un bosque dañado."
+         width="500">
+
+    <h2>Mas informacion</h2>
+
+    <p>
+        Si deseas conocer mas sobre la reforestacion y el cuidado de los ecosistemas forestales puedes visitar el siguiente sitio:
+    </p>
+
+    <a href="https://www.biodiversidad.gob.mx/diversidad/reforestacion" target="_blank">
+        Mas informacion sobre reforestacion y cuidado ambiental
+    </a>
+
+    <h2>Actua ahora</h2>
+
+    <p>
+        Planta un arbol hoy y ayuda a devolverle la vida a nuestros bosques de Mexico!
+    </p>
+
+</body>
+
+</html>
